@@ -5,9 +5,10 @@ tagline: "把零散想法记下来、连成关系网、随时按线索找到它�
 stage: idea
 tags: [Node.js, TypeScript]
 accent: lime
-updated: "2026-10-12"
+updated: "2026-12-17"
 example: false
 cover: ./sketch.svg
+repo: https://github.com/EliaV867/inspiration-connector
 ---
 
 ## 我想解决什么问题
