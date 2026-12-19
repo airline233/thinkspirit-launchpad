@@ -37,7 +37,7 @@ demo: https://where-r-u.nuist.al233.cn
 
 ## 草图
 
-
+[![草图](./sketch.svg)](./sketch.svg)
 
 ## 下一步与想问的问题
 
